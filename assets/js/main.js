@@ -449,6 +449,64 @@
  }
 
  /* ==========================================================================
+    Dashboard Interactive Widgets (Blend Ratio, Order Estimator, Slot Toggles)
+    ========================================================================== */
+ const blendInputs = ['#blend-wheat', '#blend-ragi', '#blend-oats', '#blend-chana'].map(id => document.querySelector(id)).filter(Boolean);
+ const blendTotalBadge = document.getElementById('dash-blend-total');
+ const blendPreviewBar = document.getElementById('dash-blend-preview-bar');
+ if (blendInputs.length === 4 && blendTotalBadge && blendPreviewBar) {
+  const segs = blendPreviewBar.querySelectorAll('div');
+  function updateBlendPreview() {
+   const vals = blendInputs.map(inp => Math.max(0, Math.min(100, parseInt(inp.value, 10) || 0)));
+   const sum = vals.reduce((a, b) => a + b, 0);
+   blendTotalBadge.textContent = sum === 100 ? 'Total: 100% (Balanced)' : `Total: ${sum}% (Adjust to 100%)`;
+   blendTotalBadge.classList.toggle('warn', sum !== 100);
+   const norm = sum > 0 ? sum : 100;
+   vals.forEach((v, idx) => {
+    if (segs[idx]) segs[idx].style.width = `${(v / norm) * 100}%`;
+   });
+  }
+  blendInputs.forEach(inp => inp.addEventListener('input', updateBlendPreview));
+  updateBlendPreview();
+ }
+
+ const orderProd = document.getElementById('order-product');
+ const orderQty = document.getElementById('order-qty');
+ const orderEstPrice = document.getElementById('order-est-price');
+ if (orderProd && orderQty && orderEstPrice) {
+  function updateOrderEstimate() {
+   const rateMatch = orderProd.value.match(/₹(\d+)/);
+   const qtyMatch = orderQty.value.match(/(\d+)/);
+   const rate = rateMatch ? parseInt(rateMatch[1], 10) : 68;
+   const kg = qtyMatch ? parseInt(qtyMatch[1], 10) : 5;
+   const total = rate * kg;
+   orderEstPrice.textContent = `₹${total.toLocaleString('en-IN')}`;
+  }
+  orderProd.addEventListener('change', updateOrderEstimate);
+  orderQty.addEventListener('change', updateOrderEstimate);
+  updateOrderEstimate();
+ }
+
+ document.querySelectorAll('[data-skip-slot]').forEach(btn => {
+  btn.addEventListener('click', () => {
+   const isSkipped = btn.dataset.skipped === 'true';
+   btn.dataset.skipped = isSkipped ? 'false' : 'true';
+   btn.textContent = isSkipped ? 'Skip Slot' : 'Resume Slot';
+   const statusEl = btn.closest('.dash-schedule-item')?.querySelector('.status');
+   if (statusEl) statusEl.textContent = isSkipped ? 'Scheduled' : 'Paused';
+   if (window.showToast) {
+    showToast(isSkipped ? 'Delivery slot resumed for your recurring schedule.' : 'Upcoming delivery slot paused. No charge will be billed.');
+   }
+  });
+ });
+
+ document.querySelectorAll('[data-dash-toast]').forEach(btn => {
+  btn.addEventListener('click', () => {
+   if (window.showToast) showToast(btn.dataset.dashToast);
+  });
+ });
+
+ /* ==========================================================================
     Back to Top Button (Excluded on Login, Signup & Dashboard Pages)
     ========================================================================== */
  const backToTopBtn = document.querySelector('[data-back-to-top]');

@@ -25,12 +25,13 @@
         <a href="products.html">Products</a>
         <a href="process.html">Process</a>
         <a href="contact.html">Contact</a>
+        <a href="dashboard.html">Dashboard</a>
       </nav>
       <div class="header-actions">
-        <button class="icon-btn" data-theme-toggle title="Change theme" aria-label="Switch theme">☾</button>
-        <button class="rtl-btn" data-rtl-toggle>RTL</button>
-        <a class="btn btn-secondary btn-small" href="login.html">Login</a>
-        <a class="btn btn-primary btn-small" href="dashboard.html">Dashboard</a>
+        <button class="icon-btn" type="button" data-theme-toggle title="Change theme" aria-label="Switch theme">☾</button>
+        <button class="rtl-btn" type="button" data-rtl-toggle>RTL</button>
+        <a class="btn btn-primary btn-small" href="login.html">Login</a>
+        <a class="btn btn-primary btn-small" href="products.html">Order Now</a>
       </div>
     </div>
     <div class="header-actions mobile-actions">
@@ -44,14 +45,15 @@
     <a href="products.html">Products</a>
     <a href="process.html">Process</a>
     <a href="contact.html">Contact</a>
+    <a href="dashboard.html">Dashboard</a>
     <div class="mobile-nav-actions">
       <div class="mobile-nav-toggles">
         <button class="icon-btn" type="button" data-theme-toggle title="Change theme" aria-label="Switch theme">☾</button>
         <button class="rtl-btn" type="button" data-rtl-toggle>RTL</button>
       </div>
       <div class="mobile-nav-cta">
-        <a class="btn btn-secondary btn-small" href="login.html">Login</a>
-        <a class="btn btn-primary btn-small" href="dashboard.html">Dashboard</a>
+        <a class="btn btn-primary btn-small" href="login.html">Login</a>
+        <a class="btn btn-primary btn-small" href="products.html">Order Now</a>
       </div>
     </div>
   </div>
@@ -450,6 +452,219 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 5: Farm-to-Table Cold Chain & Interactive Batch QR Certificate
+       ========================================================================== -->
+  <section class="section soft" id="traceability-hub">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Single-Estate Provenance</p>
+        <h2>Farm-to-Tawa Chain &amp; Live Batch Lab Certificate</h2>
+        <p>Every kraft sack carries a stamped harvest batch ID. Inspect how our cold-stone chain moves from native rain-fed fields to your kitchen within hours.</p>
+      </div>
+
+      <div class="trace-timeline-grid">
+        <article class="trace-step-card">
+          <div class="trace-num">01</div>
+          <h4>Single-Origin Harvest</h4>
+          <p>Procured directly from partner farming families in Sehore, Bhal, and Kumaon using non-hybrid native seeds.</p>
+        </article>
+        <article class="trace-step-card">
+          <div class="trace-num">02</div>
+          <h4>Waterless Air-Cleaning</h4>
+          <p>Cyclone aspiration and gravity de-stoning remove field dust and husks without washing or artificial bleaching.</p>
+        </article>
+        <article class="trace-step-card">
+          <div class="trace-num">03</div>
+          <h4>Sub-35°C Granite Cut</h4>
+          <p>Slow-sheared on dressed granite stones at 280 RPM only after your order arrives—preserving active wheat germ oils.</p>
+        </article>
+        <article class="trace-step-card">
+          <div class="trace-num">04</div>
+          <h4>Same-Day Kraft Dispatch</h4>
+          <p>Stitched into breathable 3-ply unbleached kraft bags with the exact milling hour and delivered within 4–6 hours.</p>
+        </article>
+      </div>
+
+      <div class="batch-sim-card">
+        <div class="batch-sim-head">
+          <div>
+            <span class="eyebrow" style="display:block;margin-bottom:4px">QR Batch Inspector</span>
+            <h3>Verify Today's Milled Lot Telemetry</h3>
+          </div>
+          <div class="batch-tabs" role="tablist" aria-label="Select batch ID">
+            <button class="batch-tab-btn active" type="button" data-batch-tab="fc-9021">Batch #FC-9021</button>
+            <button class="batch-tab-btn" type="button" data-batch-tab="fc-8411">Batch #FC-8411</button>
+            <button class="batch-tab-btn" type="button" data-batch-tab="fc-7734">Batch #FC-7734</button>
+          </div>
+        </div>
+
+        <div class="batch-data-grid">
+          <div class="batch-data-item">
+            <span class="b-label">Origin Farm Cluster</span>
+            <div class="b-val" id="batch-farm">Narmada Valley, Sehore MP (Farmer Ramphal)</div>
+            <div class="b-sub">Direct Farmgate Certified</div>
+          </div>
+          <div class="batch-data-item">
+            <span class="b-label">Milling Timestamp</span>
+            <div class="b-val" id="batch-date">Today, 06:30 AM</div>
+            <div class="b-sub">Dispatched Same Day</div>
+          </div>
+          <div class="batch-data-item">
+            <span class="b-label">Stone Discharge Temp</span>
+            <div class="b-val" id="batch-temp">32°C (Cold-Stone Grinding)</div>
+            <div class="b-sub">100% Living Amylase</div>
+          </div>
+          <div class="batch-data-item">
+            <span class="b-label">Moisture Equilibrium</span>
+            <div class="b-val" id="batch-moist">11.4% (Certified Optimal)</div>
+            <div class="b-sub">Zero Bleaching Agents</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 6: Private Mill Concierge & Seasonal Allocations
+       ========================================================================== -->
+  <section class="section" id="atelier-concierge">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Atelier Memberships</p>
+        <h2>Private Mill Concierge &amp; Seasonal Allocations</h2>
+        <p>Reserve dedicated cold-stone milling capacity each week with custom sieve calibration and personalized kraft packaging for your household.</p>
+      </div>
+
+      <div class="concierge-tier-grid">
+        <article class="concierge-card">
+          <div>
+            <span class="concierge-pill">Everyday Reserve</span>
+            <h3>Household Classic</h3>
+            <div class="concierge-price">₹1,350 <small>/ month</small></div>
+            <p>Consistent bi-weekly fresh-ground staple grains calibrated to your family's preferred roti texture.</p>
+            <ul class="checks">
+              <li>15 kg monthly Sehore Sharbati allocation</li>
+              <li>Choice of 120μm, 80μm, or 40μm sieve</li>
+              <li>Skip, pause, or swap grains anytime</li>
+            </ul>
+          </div>
+          <div>
+            <div class="concierge-brass-badge">✦ Milled within 6 hrs of doorstep drop</div>
+            <a class="btn btn-secondary" style="width:100%" href="signup.html">Select Household Classic</a>
+          </div>
+        </article>
+
+        <article class="concierge-card signature">
+          <div>
+            <span class="concierge-pill">Most Popular</span>
+            <h3>Atelier Signature</h3>
+            <div class="concierge-price">₹2,450 <small>/ month</small></div>
+            <p>Bespoke multi-origin &amp; ancient emmer blends packed in personalized monogrammed kraft sacks.</p>
+            <ul class="checks">
+              <li>25 kg split across Sharbati, Khapli &amp; Millets</li>
+              <li>Custom kitchen monogram &amp; wax seal</li>
+              <li>Priority morning slot &amp; nutritionist ratio check</li>
+            </ul>
+          </div>
+          <div>
+            <div class="concierge-brass-badge">✦ Includes seasonal Bhalia &amp; Khapli drops</div>
+            <a class="btn btn-primary" style="width:100%" href="signup.html">Join Atelier Signature</a>
+          </div>
+        </article>
+
+        <article class="concierge-card">
+          <div>
+            <span class="concierge-pill">Culinary &amp; Bulk</span>
+            <h3>Chef &amp; Estate Collective</h3>
+            <div class="concierge-price">₹5,200 <small>/ month</small></div>
+            <p>Dedicated micro-lot milling for large joint families, sourdough kitchens, and boutique cafés.</p>
+            <ul class="checks">
+              <li>60 kg custom-blended estate grain lots</li>
+              <li>Batch-level moisture &amp; protein lab sheet</li>
+              <li>Direct Master Miller calibration hotline</li>
+            </ul>
+          </div>
+          <div>
+            <div class="concierge-brass-badge">✦ Dedicated granite stone run per order</div>
+            <a class="btn btn-secondary" style="width:100%" href="contact.html">Request Estate Run</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION 7: Chef & Nutritionist Table Notes + Provenance Guarantee
+       ========================================================================== -->
+  <section class="section soft" id="chef-notes">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Tested On The Tawa</p>
+        <h2>Notes From Chefs, Nutritionists &amp; Home Kitchens</h2>
+        <p>Why culinary professionals and families switch from shelf-stored packets to freshly cold-milled estate grains.</p>
+      </div>
+
+      <div class="chef-reviews-grid">
+        <article class="chef-card">
+          <div>
+            <div class="chef-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="chef-card-quote">“The difference in hydration is immediate. Our phulkas absorb nearly 18% more warm water and stay supple inside tiffins right through dinner without turning leathery.”</p>
+          </div>
+          <div class="chef-profile-row">
+            <div class="chef-avatar-badge" aria-hidden="true">RK</div>
+            <div class="chef-info">
+              <h4>Chef Raghav Kulkarni</h4>
+              <span>Regional Bread &amp; Hearth Kitchen, Bengaluru</span>
+              <span class="chef-verified">✓ Verified Atelier Partner</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="chef-card">
+          <div>
+            <div class="chef-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="chef-card-quote">“Because Fresh Chakki mills below 35°C, the wheat germ oils and natural B-vitamins stay alive. My diabetic clients tolerate the Khapli-Jowar ratio far better than commercial atta.”</p>
+          </div>
+          <div class="chef-profile-row">
+            <div class="chef-avatar-badge" aria-hidden="true">MN</div>
+            <div class="chef-info">
+              <h4>Dr. Meera Nair</h4>
+              <span>Clinical Sports &amp; Metabolic Nutritionist</span>
+              <span class="chef-verified">✓ Verified Culinary Advisor</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="chef-card">
+          <div>
+            <div class="chef-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="chef-card-quote">“Opening the stitched kraft sack smells like a warm bakery. We keep a bi-weekly 10 kg Sharbati schedule and haven't bought a supermarket flour packet in over a year.”</p>
+          </div>
+          <div class="chef-profile-row">
+            <div class="chef-avatar-badge" aria-hidden="true">AS</div>
+            <div class="chef-info">
+              <h4>Ananya &amp; Vikram Sen</h4>
+              <span>Indiranagar Household Subscribers</span>
+              <span class="chef-verified">✓ 28+ Fresh Batches Delivered</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="provenance-cert-card">
+        <div class="provenance-seal-emblem" aria-hidden="true">🌾</div>
+        <p class="eyebrow">The Master Miller Guarantee</p>
+        <h2 style="margin-bottom:12px">100% Cloud-Soft Roti &amp; Living-Germ Pledge</h2>
+        <p style="max-width:640px;margin:0 auto 24px">Every Fresh Chakki Atelier bag is guaranteed cold-milled under 38°C within 6 hours of dispatch—with zero chemical bleaches, zero preservatives, and full single-origin traceability. If your first batch doesn't roll smoother and puff softer, we will re-mill a replacement free.</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="products.html">Explore All Estate Grains</a>
+          <a class="btn btn-secondary" href="process.html">Inspect Our Milling Process</a>
         </div>
       </div>
     </div>

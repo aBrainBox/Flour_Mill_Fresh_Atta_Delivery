@@ -6,8 +6,13 @@
 
 <main class="dashboard-shell">
   <aside class="dash-side">
-    <h3>Customer Dashboard</h3>
-    <p class="dash-side-sub" style="font-size:.84rem;padding:0 12px;margin-bottom:0">Welcome to your pantry hub</p>
+    <div class="dash-profile-pill">
+      <div class="dash-avatar" aria-hidden="true">AM</div>
+      <div class="dash-profile-meta">
+        <strong>Arjun Mehta</strong>
+        <span>Indiranagar &bull; Family Plan</span>
+      </div>
+    </div>
     <nav class="dash-nav" aria-label="Dashboard sections">
       <button type="button" class="active" data-dash-tab="overview">▦ &nbsp; Overview</button>
       <button type="button" data-dash-tab="orders">▤ &nbsp; Orders &amp; Invoices</button>
@@ -16,54 +21,194 @@
         <button class="icon-btn" type="button" data-theme-toggle title="Change theme" aria-label="Switch theme">☾</button>
         <button class="rtl-btn" type="button" data-rtl-toggle>RTL</button>
       </div>
-      <a class="btn btn-secondary btn-small dash-logout-btn" href="index.html">Logout</a>
     </nav>
+    <div class="dash-side-widget">
+      <strong>Granite Chakki #02 Live</strong>
+      <p>Currently milling Sehore Sharbati at 31.4°C. Afternoon cutoff at 2:00 PM.</p>
+      <span class="status">Same-Day Slot Open</span>
+    </div>
+    <a class="btn btn-secondary btn-small dash-logout-btn" href="index.html">Logout</a>
   </aside>
 
   <section class="dash-main">
     <!-- TAB 1: OVERVIEW -->
     <div class="dash-panel active" id="overview">
-      <p class="eyebrow">Your account</p>
-      <h1 style="font-size:2.3rem">Good morning, Arjun!</h1>
-      <p>Here is a live summary of your fresh flour orders, active dispatch and pantry balance.</p>
+      <div class="dash-header-row">
+        <div>
+          <p class="eyebrow">Your account</p>
+          <h1>Good morning, Arjun!</h1>
+          <p>Live overview of your fresh stone-milled orders, active dispatch, and household grain blend.</p>
+        </div>
+        <div class="dash-header-actions">
+          <button type="button" class="btn btn-primary btn-small" data-dash-tab="orders">Place Fresh Order</button>
+          <button type="button" class="btn btn-secondary btn-small" data-dash-tab="account">Edit Blend Ratio</button>
+        </div>
+      </div>
 
-      <div class="grid grid-3">
+      <div class="dash-kpi-grid">
         <div class="card stat-card">
           <p>Next delivery</p>
-          <div class="stat-value" style="font-size:1.35rem">Sat, 14 Nov</div>
+          <div class="stat-value">Sat, 14 Nov</div>
           <small>Morning Slot &bull; 7:30 AM</small>
         </div>
         <div class="card stat-card">
           <p>Active plan</p>
-          <div class="stat-value" style="font-size:1.35rem">Family Bi-Weekly</div>
+          <div class="stat-value">Family Bi-Weekly</div>
           <small>10 kg &bull; MP Sharbati Medium</small>
         </div>
         <div class="card stat-card">
+          <p>Fresh milled (YTD)</p>
+          <div class="stat-value">65 kg</div>
+          <small>7 stone-milled batches &bull; Avg 32°C</small>
+        </div>
+        <div class="card stat-card">
           <p>Pantry credit</p>
-          <div class="stat-value" style="font-size:1.35rem">₹1,240</div>
+          <div class="stat-value">₹1,240</div>
           <small>Auto-applied on next order</small>
         </div>
       </div>
 
-      <div class="card card-body" style="margin-top:22px">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px">
-          <div>
-            <span class="eyebrow" style="display:block;margin-bottom:4px">Live Dispatch</span>
-            <h3 style="margin:0">Order #FC-4108 &bull; MP Sharbati Wheat (5 kg, Medium Grind)</h3>
-            <p style="margin:4px 0 0;font-size:.88rem">Milled Today at 11:15 AM on Granite Chakki #02 (31.4°C)</p>
+      <div class="dash-grid-2">
+        <div class="card card-body">
+          <div class="dash-card-head">
+            <div>
+              <span class="eyebrow" style="display:block;margin-bottom:4px">Live Dispatch</span>
+              <h3>Order #FC-4108 &bull; MP Sharbati (5 kg)</h3>
+              <p style="margin:4px 0 0;font-size:.86rem">Milled Today at 11:15 AM on Granite Chakki #02 (31.4°C)</p>
+            </div>
+            <span class="status">Out for Delivery</span>
           </div>
-          <span class="status">Out for Delivery</span>
+          <div class="dash-tracker-steps">
+            <div class="dash-step done">
+              <strong>✓ Cleaned</strong>
+              <span>Air-cyclone 10:40 AM</span>
+            </div>
+            <div class="dash-step done">
+              <strong>✓ Cold Milled</strong>
+              <span>280 RPM &bull; 31.4°C</span>
+            </div>
+            <div class="dash-step done">
+              <strong>✓ Kraft Packed</strong>
+              <span>Batch #FC-9021</span>
+            </div>
+            <div class="dash-step active">
+              <strong>● En Route</strong>
+              <span>ETA 5:30 – 6:30 PM</span>
+            </div>
+          </div>
+          <div class="notice">
+            <strong>Delivery Partner:</strong> Ramesh K. (<a href="tel:+919876543210" style="color:var(--brand);font-weight:700">+91 98765 43210</a>) &bull; Kraft bag sealed with batch QR
+          </div>
         </div>
-        <div class="notice">
-          <strong>Expected Arrival:</strong> Today between 5:30 PM – 6:30 PM &bull; Delivery Partner: Ramesh K. (<a href="tel:+919876543210" style="color:var(--brand);font-weight:700">+91 98765 43210</a>)
+
+        <div class="card card-body">
+          <div class="dash-card-head">
+            <div>
+              <span class="eyebrow" style="display:block;margin-bottom:4px">Pantry &amp; Blend</span>
+              <h3>Saved Household Blend</h3>
+            </div>
+            <button type="button" class="dash-btn-inline" data-dash-toast="Repeat order #FC-4108 queued for today's 2:00 PM milling batch!">Repeat Last Grind</button>
+          </div>
+          <div class="dash-pantry-meter">
+            <div class="dash-pantry-top">
+              <span>Estimated Flour Remaining in Tin</span>
+              <strong style="color:var(--brand)">~3.4 kg (5 days left)</strong>
+            </div>
+            <div class="dash-pantry-track">
+              <div class="dash-pantry-fill"></div>
+            </div>
+          </div>
+          <div class="blend-bar" aria-label="Saved household grain ratio">
+            <div style="width:60%;background:var(--brand);height:100%"></div>
+            <div style="width:20%;background:#d97706;height:100%"></div>
+            <div style="width:10%;background:#78350f;height:100%"></div>
+            <div style="width:10%;background:#18794e;height:100%"></div>
+          </div>
+          <div class="dash-blend-legend">
+            <span><i class="dash-blend-dot" style="background:var(--brand)"></i>60% MP Sharbati Wheat</span>
+            <span><i class="dash-blend-dot" style="background:#d97706"></i>20% Ragi Millet</span>
+            <span><i class="dash-blend-dot" style="background:#78350f"></i>10% Rolled Oats</span>
+            <span><i class="dash-blend-dot" style="background:#18794e"></i>10% Roasted Chana</span>
+          </div>
         </div>
       </div>
 
-      <div class="card card-body" style="margin-top:22px">
-        <h3>Quick actions</h3>
-        <div class="hero-actions" style="margin-top:12px">
-          <button type="button" class="btn btn-primary" data-dash-tab="orders">Place an Order</button>
-          <button type="button" class="btn btn-secondary" data-dash-tab="account">Manage Schedule &amp; Blend</button>
+      <div class="dash-grid-2">
+        <div class="card card-body">
+          <div class="dash-card-head">
+            <div>
+              <span class="eyebrow" style="display:block;margin-bottom:4px">Upcoming Drops</span>
+              <h3>Recurring Milling Calendar</h3>
+            </div>
+            <button type="button" class="dash-btn-inline" data-dash-tab="account">Change Frequency</button>
+          </div>
+          <div class="dash-schedule-list">
+            <div class="dash-schedule-item">
+              <div>
+                <strong>Sat, 14 Nov &bull; 7:30 AM</strong>
+                <small>10 kg MP Sharbati Wheat (Medium Grind)</small>
+              </div>
+              <div class="dash-schedule-right">
+                <span class="status">Scheduled</span>
+                <button type="button" class="dash-btn-inline" data-skip-slot data-skipped="false">Skip Slot</button>
+              </div>
+            </div>
+            <div class="dash-schedule-item">
+              <div>
+                <strong>Sat, 28 Nov &bull; 7:30 AM</strong>
+                <small>10 kg MP Sharbati Wheat (Medium Grind)</small>
+              </div>
+              <div class="dash-schedule-right">
+                <span class="status">Scheduled</span>
+                <button type="button" class="dash-btn-inline" data-skip-slot data-skipped="false">Skip Slot</button>
+              </div>
+            </div>
+            <div class="dash-schedule-item">
+              <div>
+                <strong>Wed, 02 Dec &bull; 5:30 PM</strong>
+                <small>5 kg Khapli Emmer Wheat (Fine Grind)</small>
+              </div>
+              <div class="dash-schedule-right">
+                <span class="status">Scheduled</span>
+                <button type="button" class="dash-btn-inline" data-skip-slot data-skipped="false">Skip Slot</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-body">
+          <div class="dash-card-head">
+            <div>
+              <span class="eyebrow" style="display:block;margin-bottom:4px">Recent Batches</span>
+              <h3>Latest Delivered Orders</h3>
+            </div>
+            <button type="button" class="dash-btn-inline" data-dash-tab="orders">View All Orders</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" style="min-width:420px">
+              <thead><tr><th>Order</th><th>Grain &amp; Pack</th><th>Temp</th><th>Action</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td>#FC-4108</td>
+                  <td>MP Sharbati &bull; 5 kg</td>
+                  <td>31.4°C</td>
+                  <td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-4108 added to today's afternoon milling queue.">Reorder</button></td>
+                </tr>
+                <tr>
+                  <td>#FC-3984</td>
+                  <td>Khapli Emmer &bull; 5 kg</td>
+                  <td>32.8°C</td>
+                  <td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-3984 added to today's afternoon milling queue.">Reorder</button></td>
+                </tr>
+                <tr>
+                  <td>#FC-3871</td>
+                  <td>Multi-grain &bull; 10 kg</td>
+                  <td>33.1°C</td>
+                  <td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-3871 added to today's afternoon milling queue.">Reorder</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
@@ -106,6 +251,10 @@
             <label for="order-addr">Delivery address</label>
             <textarea id="order-addr" rows="2" placeholder="Plot 14, Indiranagar Stage II, Bengaluru – 560038"></textarea>
           </div>
+          <div class="dash-order-est">
+            <span>Estimated Total (Free Delivery 5 kg+)</span>
+            <strong id="order-est-price">₹340</strong>
+          </div>
           <button type="submit" class="btn btn-primary">Confirm Fresh Order</button>
         </form>
 
@@ -117,18 +266,28 @@
             <li>Batch QR traceability stamped on every bag</li>
             <li>100% whole wheat germ &amp; natural bran retained</li>
           </ul>
-          <div class="notice"><strong>Free Doorstep Delivery</strong> on recurring plans and orders of 5 kg or above.</div>
+          <div class="dash-mill-slots">
+            <div class="dash-mill-slot-row">
+              <span><strong>Morning Batch</strong> &bull; 7:30 AM Drop</span>
+              <span class="status">Milled 6:00 AM</span>
+            </div>
+            <div class="dash-mill-slot-row">
+              <span><strong>Evening Batch</strong> &bull; 5:30 PM Drop</span>
+              <span class="status">Cutoff 2:00 PM</span>
+            </div>
+          </div>
+          <div class="notice" style="margin-top:16px"><strong>Free Doorstep Delivery</strong> on recurring plans and orders of 5 kg or above.</div>
         </div>
       </div>
 
       <h3 style="margin-top:30px">Order History</h3>
       <div class="card table-wrap">
         <table class="data-table">
-          <thead><tr><th>Order ID</th><th>Product &amp; Grind</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead>
+          <thead><tr><th>Order ID</th><th>Product &amp; Grind</th><th>Date</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
           <tbody>
-            <tr><td>#FC-4108</td><td>MP Sharbati Wheat &bull; 5 kg (Medium)</td><td>07 Nov 2026</td><td>₹340</td><td><span class="status">Out for Delivery</span></td></tr>
-            <tr><td>#FC-3984</td><td>Khapli Emmer Wheat &bull; 5 kg (Fine)</td><td>24 Oct 2026</td><td>₹575</td><td><span class="status">Delivered</span></td></tr>
-            <tr><td>#FC-3871</td><td>Multi-grain Blend &bull; 10 kg (Medium)</td><td>10 Oct 2026</td><td>₹960</td><td><span class="status">Delivered</span></td></tr>
+            <tr><td>#FC-4108</td><td>MP Sharbati Wheat &bull; 5 kg (Medium)</td><td>07 Nov 2026</td><td>₹340</td><td><span class="status">Out for Delivery</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-4108 queued for repeat grind.">Reorder</button></td></tr>
+            <tr><td>#FC-3984</td><td>Khapli Emmer Wheat &bull; 5 kg (Fine)</td><td>24 Oct 2026</td><td>₹575</td><td><span class="status">Delivered</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-3984 queued for repeat grind.">Reorder</button></td></tr>
+            <tr><td>#FC-3871</td><td>Multi-grain Blend &bull; 10 kg (Medium)</td><td>10 Oct 2026</td><td>₹960</td><td><span class="status">Delivered</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Order #FC-3871 queued for repeat grind.">Reorder</button></td></tr>
           </tbody>
         </table>
       </div>
@@ -136,11 +295,11 @@
       <h3 style="margin-top:28px">Invoices &amp; Billing</h3>
       <div class="card table-wrap">
         <table class="data-table">
-          <thead><tr><th>Invoice</th><th>Order</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead>
+          <thead><tr><th>Invoice</th><th>Order</th><th>Date</th><th>Amount</th><th>Status</th><th>Receipt</th></tr></thead>
           <tbody>
-            <tr><td>INV-2026-118</td><td>#FC-4108</td><td>07 Nov 2026</td><td>₹340</td><td><span class="status">Paid</span></td></tr>
-            <tr><td>INV-2026-104</td><td>#FC-3984</td><td>24 Oct 2026</td><td>₹575</td><td><span class="status">Paid</span></td></tr>
-            <tr><td>INV-2026-089</td><td>#FC-3871</td><td>10 Oct 2026</td><td>₹960</td><td><span class="status">Paid</span></td></tr>
+            <tr><td>INV-2026-118</td><td>#FC-4108</td><td>07 Nov 2026</td><td>₹340</td><td><span class="status">Paid</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Downloading GST receipt INV-2026-118 (PDF).">Download PDF</button></td></tr>
+            <tr><td>INV-2026-104</td><td>#FC-3984</td><td>24 Oct 2026</td><td>₹575</td><td><span class="status">Paid</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Downloading GST receipt INV-2026-104 (PDF).">Download PDF</button></td></tr>
+            <tr><td>INV-2026-089</td><td>#FC-3871</td><td>10 Oct 2026</td><td>₹960</td><td><span class="status">Paid</span></td><td><button type="button" class="dash-btn-inline" data-dash-toast="Downloading GST receipt INV-2026-089 (PDF).">Download PDF</button></td></tr>
           </tbody>
         </table>
       </div>
@@ -177,8 +336,17 @@
         </form>
 
         <form class="card card-body" data-demo-form data-message="Your custom grain blend ratio has been saved.">
-          <h3>Custom Blend Ratio (%)</h3>
+          <div class="dash-card-head" style="margin-bottom:8px">
+            <h3>Custom Blend Ratio (%)</h3>
+            <span class="dash-blend-total" id="dash-blend-total">Total: 100% (Balanced)</span>
+          </div>
           <p style="font-size:.88rem">Set ingredient percentages for your household multi-grain blend.</p>
+          <div class="blend-bar" id="dash-blend-preview-bar" style="margin-bottom:14px">
+            <div style="width:60%;background:var(--brand);height:100%"></div>
+            <div style="width:20%;background:#d97706;height:100%"></div>
+            <div style="width:10%;background:#78350f;height:100%"></div>
+            <div style="width:10%;background:#18794e;height:100%"></div>
+          </div>
           <div class="form-row">
             <div class="field"><label for="blend-wheat">Sharbati Wheat %</label><input id="blend-wheat" type="number" min="0" max="100" value="60"></div>
             <div class="field"><label for="blend-ragi">Ragi Millet %</label><input id="blend-ragi" type="number" min="0" max="100" value="20"></div>
@@ -197,8 +365,12 @@
           <div class="field"><label for="acc-name">Full name</label><input id="acc-name" value="Arjun Mehta" placeholder="e.g. Arjun Mehta"></div>
           <div class="field"><label for="acc-phone">Phone number</label><input id="acc-phone" type="tel" value="+91 98765 43210" placeholder="+91 98765 43210"></div>
         </div>
-        <div class="field"><label for="acc-email">Email address</label><input id="acc-email" type="email" value="arjun.mehta@gmail.com" placeholder="arjun.mehta@gmail.com"></div>
+        <div class="form-row">
+          <div class="field"><label for="acc-email">Email address</label><input id="acc-email" type="email" value="arjun.mehta@gmail.com" placeholder="arjun.mehta@gmail.com"></div>
+          <div class="field"><label for="acc-monogram">Kraft bag label name</label><input id="acc-monogram" value="The Mehta Kitchen" placeholder="e.g. The Mehta Kitchen"></div>
+        </div>
         <div class="field"><label for="acc-addr">Saved doorstep address</label><textarea id="acc-addr" rows="2" placeholder="House number, street, locality, Bengaluru – 560038">Plot 14, 12th Main, Indiranagar Stage II, Bengaluru – 560038</textarea></div>
+        <div class="field"><label for="acc-notes">Delivery drop instructions</label><input id="acc-notes" value="Leave sealed kraft bag with security desk if away; ring bell once." placeholder="Gate code or drop preference"></div>
         <button type="submit" class="btn btn-primary">Save Profile Changes</button>
       </form>
     </div>
